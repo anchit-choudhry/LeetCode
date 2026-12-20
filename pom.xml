@@ -8,6 +8,7 @@
   <packaging>jar</packaging>
   <name>leetcode-snippets</name>
   <url>https://maven.apache.org</url>
+
   <build>
     <plugins>
       <plugin>
@@ -15,12 +16,12 @@
         <artifactId>maven-compiler-plugin</artifactId>
         <version>${maven.compiler.version}</version>
         <configuration>
-          <source>${java.version}</source>
-          <target>${java.version}</target>
+          <release>${java.version}</release>
         </configuration>
       </plugin>
     </plugins>
   </build>
+
   <dependencies>
     <dependency>
       <groupId>org.apache.commons</groupId>
@@ -28,6 +29,7 @@
       <version>${commons-text.version}</version>
     </dependency>
   </dependencies>
+
   <properties>
     <java.version>25</java.version>
     <maven.compiler.version>3.16.0</maven.compiler.version>
